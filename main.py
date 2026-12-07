@@ -5,7 +5,7 @@ import pandas as pd
 import mediapipe as mp
 from collections import deque, Counter
 from utils import normalize_landmarks
-from guitar_synth import play_chord, stop_chord, close_audio
+from piano_synth import play_chord, stop_chord, close_audio
 
 print("2. Membaca dataset...")
 df = pd.read_csv("dataset_chord.csv")
