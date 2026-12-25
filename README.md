@@ -3,9 +3,9 @@
 Proyek Tugas Besar Mata Kuliah Kecerdasan Buatan (Tahun Akademik 2026-2027) — Universitas Telkom.
 
 ## Anggota Kelompok
-1. Haykal Ihsan Raditya - 101032430011 - Kontribusi: Merancang Computer Vision dan Deteksi Gestur Tangan
-2. Fito Meindita Hasan - 101032400099 - Kontribusi: Membuat Dataset dan Algoritma K-Nearest Neighbors (KNN) 
-3. Danu Yoda Lingga - 101032400078 - Kontribusi: Mengintegrasikan Sistem dan Intesis Audio
+1. Haykal Ihsan Raditya - 101032430011 - Kontribusi: Merancang Computer Vision dan Deteksi Gestur Tangan & Laporan
+2. Fito Meindita Hasan - 101032400099 - Kontribusi: Membuat Dataset dan Algoritma K-Nearest Neighbors (KNN) & Laporan
+3. Danu Yoda Lingga - 101032400078 - Kontribusi: Mengintegrasikan Sistem dan Intesis Audio & Laporan
 
 ## Deskripsi Sistem
 Aplikasi ini mendeteksi bentuk gestur jari tangan secara *real-time* melalui webcam dan menerjemahkannya menjadi nada akor piano berkelanjutan (*continuous sustain*).
