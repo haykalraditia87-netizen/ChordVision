@@ -1,4 +1,5 @@
-# AI Virtual Piano Chord berbasis Gestur Jari menggunakan K-Nearest Neighbors (KNN)
+# CHORDVISION - Implementasi Machine Learning Berbasis Computer Vision untuk Pengenalan Gestur Jari Tangan sebagai Kendali Progresi Akor Musik Secara Real-Time
+
 
 Proyek Tugas Besar Mata Kuliah Kecerdasan Buatan (Tahun Akademik 2026-2027) — Universitas Telkom.
 
